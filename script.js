@@ -1,62 +1,27 @@
-/* ----- Simple smooth scroll for on-page links ----- */
-document.querySelectorAll('a[href^="#"]').forEach(a=>{
-  a.addEventListener('click', e=>{
-    const id = a.getAttribute('href');
-    if(id.length>1){
-      e.preventDefault();
-      document.querySelector(id)?.scrollIntoView({behavior:'smooth', block:'start'});
-    }
-  });
-});
-
-/* ----- GALLERIES ----- */
-/* Add more images by pushing to these arrays (filenames in repo root). */
-const galleries = {
-  patio: [
-    { src: "./before1.jpg",  caption: "Patio — Before" },
-    { src: "./after1.jpg",   caption: "Patio — After"  },
-    { src: "./beforeandafter.jpg", caption: "Patio — Clean finish" }
-  ]
+const $=id=>document.getElementById(id);
+const menu=document.querySelector('.menu'), dialog=document.querySelector('dialog');
+function expand(open){
+ menu.setAttribute('aria-expanded',String(open));
+ $('nav').classList.toggle('open',open);
+}
+menu.onclick=()=>expand(!$('nav').classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))expand(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')expand(false)});
+document.querySelectorAll('[data-job]').forEach(a=>a.onclick=()=>{$('job').value=a.dataset.job});
+document.querySelector('.close').onclick=()=>dialog.close();
+const statusLine=dialog.querySelector('small');
+$('quote').onsubmit=e=>{
+ e.preventDefault();
+ const val=id=>$(id).value.trim();
+ if(!val('name')){$('name').value='';$('name').reportValidity();return}
+ const postcode=val('postcode').toUpperCase(), service=val('job');
+ const body=['Hi Ashley,','Could I get a quote for the following?',[service,postcode,val('notes')].filter(Boolean).join('\n'),['Thanks,',val('name'),val('tel')].filter(Boolean).join('\n')].join('\n\n');
+ $('draft').value=body;
+ $('email').href='mailto:hydrosmiths123@gmail.com?subject='+encodeURIComponent('Quote request - '+service+' - '+postcode)+'&body='+encodeURIComponent(body);
+ statusLine.textContent='Use your email app to finish sending.';
+ dialog.showModal()
 };
-
-function renderGallery(id, items){
-  const el = document.getElementById(id);
-  if(!el) return;
-  el.innerHTML = "";
-  items.forEach((it, i)=>{
-    const card = document.createElement('button');
-    card.className = 'thumb';
-    card.setAttribute('aria-label', it.caption || 'Work photo');
-    card.innerHTML = `
-      <img loading="lazy" src="${it.src}" alt="${it.caption || 'HydroSmiths work'}">
-      ${i===0?'<span class="badge">Before</span>':''}
-      ${i===1?'<span class="badge">After</span>':''}
-    `;
-    card.addEventListener('click', ()=>openLightbox(it.src, it.caption));
-    el.appendChild(card);
-  });
+$('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('draft').value);statusLine.textContent='Copied. Paste into an email or text to Ashley.'}
+ catch{$('draft').focus();$('draft').select();statusLine.textContent='Select Copy to copy the highlighted text.'}
 }
-
-renderGallery('patio-gallery', galleries.patio);
-
-/* ----- LIGHTBOX (zoom with ESC & Close button) ----- */
-const lb = document.getElementById('lightbox');
-const lbImg = lb.querySelector('.lightbox-img');
-const lbCap = lb.querySelector('.lightbox-caption');
-const lbClose = lb.querySelector('.lightbox-close');
-
-function openLightbox(src, cap){
-  lbImg.src = src;
-  lbCap.textContent = cap || '';
-  lb.classList.add('open');
-  lb.setAttribute('aria-hidden','false');
-}
-function closeLightbox(){
-  lb.classList.remove('open');
-  lb.setAttribute('aria-hidden','true');
-  lbImg.src = '';
-  lbCap.textContent = '';
-}
-lbClose.addEventListener('click', closeLightbox);
-lb.addEventListener('click', (e)=>{ if(e.target===lb) closeLightbox(); });
-document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeLightbox(); });

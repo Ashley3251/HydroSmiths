@@ -1,590 +1,70 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HydroSmiths — Driveway & Patio Cleaning in North Walsham</title>
-  <meta name="description" content="Professional driveway & patio cleaning in North Walsham. Where Pressure Meets Precision. Get 10% off your first clean — call or book today!">
-  <link rel="icon" href="https://www.hydro-smiths.com/hydrosmiths%20logo.png" type="image/png">
-  <link rel="canonical" href="https://www.hydro-smiths.com/">
-
-  <!-- Social -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="HydroSmiths — Driveway & Patio Cleaning in North Walsham">
-  <meta property="og:description" content="Local, reliable pressure washing for patios, driveways, walls and roofs. 10% off your first clean — book today!">
-  <meta property="og:url" content="https://www.hydro-smiths.com/">
-  <meta property="og:image" content="https://www.hydro-smiths.com/hydrosmiths%20logo.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="HydroSmiths — Driveway & Patio Cleaning in North Walsham">
-  <meta name="twitter:description" content="Local, reliable pressure washing. 10% off your first clean — book today!">
-  <meta name="twitter:image" content="https://www.hydro-smiths.com/hydrosmiths%20logo.png">
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17611140787"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'AW-17611140787');
-  </script>
-
-  <!-- Click-to-call conversion -->
-  <script>
-    function gtag_report_conversion(url) {
-      var cb = function () { if (typeof url !== 'undefined') window.location = url; };
-      try {
-        gtag('event', 'conversion', {
-          'send_to': 'AW-17611140787/bBe7CKfc668bELPd0s1B',
-          'value': 1.0, 'currency': 'GBP', 'event_callback': cb
-        });
-      } catch(e) { cb(); }
-      return false;
-    }
-  </script>
-
-  <!-- ====== INLINE CSS (yours) ====== -->
-  <style>
-  /* =========================
-     HydroSmiths — Global CSS
-     (cleaned + mobile polish)
-     ========================= */
-
-  :root{
-    --navy:#0B2A4A;
-    --navy-2:#0F3C73;
-    --sky:#00CFFF;
-    --ink:#0B1220;
-    --text:#E6EEF5;
-    --card:#0F1624;
-    --muted:#A9B7C6;
-    --accent:#F5A524; /* 10% off badge */
-    --bg:#0A0F18;
-    --panel:#0E1523;
-    --radius:16px;
-  }
-
-  /* Base */
-  *{box-sizing:border-box}
-  html,body{
-    margin:0; padding:0; background:var(--bg); color:var(--text);
-    font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif;
-    line-height:1.55;
-  }
-  img{max-width:100%; height:auto; display:block}
-  a{color:var(--sky); text-decoration:none}
-  a:hover{opacity:.9}
-  .wrap{max-width:1100px; margin:0 auto; padding:0 16px}
-
-  /* Header */
-  .site-header{
-    position:sticky; top:0; z-index:50;
-    background:linear-gradient(90deg,var(--navy) 0%, var(--navy-2) 100%);
-    box-shadow:0 2px 0 rgba(0,0,0,.2);
-  }
-  .nav-row{display:flex; align-items:center; gap:16px; padding:10px 0}
-  .brand{display:flex; align-items:center; gap:10px; font-weight:700; color:#fff}
-  .brand-logo{width:28px; height:28px; border-radius:50%; object-fit:cover}
-  .nav-links{display:flex; gap:18px; margin-left:auto}
-  .nav-links a{color:#cfe6ff}
-  .nav-cta{display:flex; gap:10px; flex-wrap:wrap}
-  .phone-link{background:#112b4a; color:#fff; padding:8px 10px; border-radius:10px}
-
-  .btn{
-    display:inline-flex; align-items:center; justify-content:center;
-    border:0; border-radius:12px; padding:10px 14px; font-weight:700; cursor:pointer
-  }
-  .btn-primary{background:var(--sky); color:#00263d}
-  .btn-primary:hover{filter:saturate(1.1)}
-  /* Accent + outline variants */
-  .btn-accent{background:var(--sky); color:#00142a!important; font-weight:800}
-  .btn-accent:hover{filter:brightness(1.08)}
-  .btn-outline{
-    border:2px solid var(--sky); color:var(--sky); background:transparent;
-    font-weight:800; border-radius:12px; padding:10px 14px
-  }
-  .btn-outline:hover{background:var(--sky); color:#00142a}
-
-  @media (max-width:860px){
-    .nav-links{display:none}
-    .nav-cta{margin-left:auto}
-  }
-
-  /* Hero */
-  .hero{
-    background:
-      radial-gradient(1200px 600px at -10% -30%, rgba(255,255,255,.05), transparent 60%),
-      linear-gradient(135deg, #0a2441 0%, #143c6b 60%, #0b2a4a 100%);
-    padding:42px 0 26px;
-  }
-  .hero-grid{display:grid; grid-template-columns:110px 1fr; align-items:center; gap:18px}
-  .hero-badge{display:flex; align-items:center; justify-content:center}
-  .hero-logo{width:84px; height:84px; border-radius:50%; box-shadow:0 0 0 6px rgba(255,255,255,.08)}
-  .hero-copy h1{margin:0 0 8px; font-size:clamp(26px,4.6vw,42px)}
-  .hero-sub{margin:0 0 12px; color:#d9e8f7; max-width:45ch}
-  .actions{display:flex; gap:12px; align-items:center; flex-wrap:wrap}
-  .offer-pill{background:var(--accent); color:#2b1900; padding:10px 14px; border-radius:12px; font-weight:800}
-
-  /* Proof & Trust */
-  .hero-proof{display:grid; gap:12px; margin-top:14px}
-  .proof-pair{display:grid; grid-template-columns:1fr 1fr; gap:8px}
-  .proof-pair img{width:100%; height:auto; border-radius:12px}
-  .badge-wrap{position:relative}
-  .img-badge{
-    position:absolute; top:10px; left:10px; padding:6px 10px; border-radius:999px;
-    font-size:.85rem; font-weight:800; color:#00142a; background:#fff;
-    box-shadow:0 2px 8px rgba(0,0,0,.15)
-  }
-  .img-badge.before{background:#ffd6d6}
-  .img-badge.after{background:#d6ffdf}
-  .trust-strip{
-    display:grid; grid-auto-flow:column; gap:12px; align-items:center;
-    background:linear-gradient(90deg,#0f2a3f,#0b1f30); color:#fff; border-radius:12px;
-    padding:10px 14px; font-size:.95rem
-  }
-  .trust-strip span{display:flex; gap:8px; align-items:center; white-space:nowrap}
-
-  /* Sections */
-  .section{padding:42px 0}
-  .section.alt{background:var(--panel)}
-  .section-title{margin:0 0 18px; font-size:clamp(22px,3.6vw,28px)}
-  .cards{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
-  .card{
-    background:var(--card); padding:18px; border-radius:var(--radius);
-    display:flex; align-items:center; justify-content:center; min-height:84px; color:#fff;
-    box-shadow:0 1px 0 rgba(0,0,0,.3)
-  }
-  .card:hover{outline:2px solid rgba(0,207,255,.2)}
-  .card h3{margin:0}
-
-  @media (max-width:880px){ .cards{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:520px){ .cards{grid-template-columns:1fr} }
-
-  /* Gallery */
-  .gallery-title{margin:10px 0 4px}
-  .gallery-sub{margin:0 0 12px; color:var(--muted)}
-  .gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
-  .thumb{position:relative; overflow:hidden; border-radius:14px; background:#0b1322; cursor:pointer}
-  .thumb img{width:100%; height:170px; object-fit:cover; transition:transform .25s ease}
-  .thumb:hover img{transform:scale(1.03)}
-  .thumb .badge{
-    position:absolute; left:8px; top:8px; background:rgba(0,0,0,.55);
-    color:#fff; font-weight:700; border-radius:10px; padding:4px 8px; font-size:12px
-  }
-
-  /* About & Contact */
-  .about-grid{display:block}
-  .contact{background:linear-gradient(180deg, var(--navy) 0%, #0f2f53 100%)}
-  .contact-grid{display:grid; grid-template-columns:330px 1fr; gap:22px; align-items:start}
-  .contact-left a{color:#fff}
-  .contact-form{
-    display:grid; grid-template-columns:1fr 1fr; gap:12px;
-    background:rgba(0,0,0,.25); padding:16px; border-radius:14px
-  }
-  .contact-form label{display:flex; flex-direction:column; gap:6px}
-  .contact-form .full{grid-column:1/-1}
-  .contact-form input, .contact-form textarea, .contact-form select{
-    background:#07101c; border:1px solid rgba(255,255,255,.08);
-    color:#e9f2fa; border-radius:10px; padding:10px
-  }
-  .small{opacity:.8; margin:6px 0 0}
-
-  @media (max-width:900px){ .contact-grid{grid-template-columns:1fr} }
-
-  /* Footer */
-  .footer{
-    padding:22px 0; background:#08101b; color:#c7d6e6; text-align:center;
-    border-top:1px solid rgba(255,255,255,.05)
-  }
-
-  /* Lightbox */
-  .lightbox{
-    position:fixed; inset:0; background:rgba(0,0,0,.78);
-    display:none; align-items:center; justify-content:center; padding:20px; z-index:100
-  }
-  .lightbox.open{display:flex}
-  .lightbox-img{max-width:92vw; max-height:85vh; border-radius:12px; box-shadow:0 10px 60px rgba(0,0,0,.5)}
-  .lightbox-close{
-    position:absolute; top:14px; right:14px; font-size:28px; line-height:1;
-    background:rgba(255,255,255,.15); border:0; border-radius:10px; color:#fff; padding:6px 10px; cursor:pointer
-  }
-  .lightbox-caption{margin-top:10px; color:#eaeef5; text-align:center}
-
-  /* Accessibility */
-  a,button,input,textarea{outline-offset:3px}
-  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid(var(--sky))}
-  @media (prefers-reduced-motion:reduce){ *{animation:none!important; transition:none!important} }
-  .faq{
-    background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.06);
-    border-radius:12px; padding:12px 14px; margin:10px 0
-  }
-  .faq summary{cursor:pointer; font-weight:700; outline:0}
-  .faq[open]{background:rgba(255,255,255,.05)}
-  .faq p{margin:.6rem 0 0}
-
-  /* Contact section – mobile hardening */
-  #contact{ padding:48px 0; background: linear-gradient(180deg, #0b2d4d 0%, #0a243f 100%); }
-  #contact .container{ max-width:1100px; margin:0 auto; padding:0 16px; }
-  #contact .panel, #contact .card, #contact .contact-card, #contact .contact-info{ width:100%; max-width:100%; border-radius:14px; }
-  #contact input, #contact textarea, #contact button{ width:100%; }
-  @media (max-width:768px){
-    #contact .grid, #contact .flex{ display:block !important; }
-    #contact .panel, #contact .card, #contact .contact-card, #contact .contact-info, #contact [class*="col"]{
-      margin:0 0 16px 0 !important; width:100% !important; max-width:100% !important;
-    }
-    #contact *{ max-width:100%; box-sizing:border-box; }
-    #contact textarea{ min-height:140px; }
-  }
-
-  /* Sticky mobile quick actions */
-  .sticky-cta{
-    position:fixed; left:0; right:0; bottom:0; z-index:9999; display:none; gap:8px;
-    padding:10px; background:#071728cc; backdrop-filter:blur(6px);
-    padding-bottom:max(10px, env(safe-area-inset-bottom, 10px));
-    box-shadow:0 -10px 30px rgba(0,0,0,.35);
-  }
-  .sticky-cta a{
-    flex:1; text-align:center; padding:12px 10px; border-radius:14px; font-weight:800;
-    box-shadow:0 10px 22px rgba(0,0,0,.25);
-  }
-  .sticky-cta .call{background:var(--sky); color:#00142a}
-  .sticky-cta .quote{border:2px solid #fff; color:#fff}
-  @media (max-width:820px){ .sticky-cta{display:flex} }
-
-  /* Keep content above sticky bar */
-  body{ padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
-
-  /* =============================
-     MOBILE POLISH
-     ============================= */
-
-  /* ≤ 640px general tweaks */
-  @media (max-width:640px){
-    .wrap{ padding:0 14px; }
-    .section{ padding:28px 0; }
-    .section-title{ font-size:22px; margin-bottom:14px; }
-
-    /* Header */
-    .nav-row{ padding:8px 0; }
-    .brand span{ font-weight:800; letter-spacing:.1px; }
-    .phone-link{ display:none; } /* we already have sticky bar */
-
-    /* Hero */
-    .hero{ padding:22px 0 10px; }
-    .hero-grid{ grid-template-columns:1fr; gap:10px; }
-    .hero-badge{ display:none; } /* cleaner top on phones */
-    .hero-copy h1{ font-size:26px; line-height:1.2; margin:0 0 8px; text-wrap:balance; }
-    .hero-sub{ font-size:15.5px; color:#e6f1fc; }
-
-    /* CTAs */
-    .actions{ display:grid; grid-auto-rows:min-content; gap:10px; }
-    .actions .btn{ width:100%; padding:13px 14px; border-radius:14px; }
-    .btn-outline{
-      border:2px solid #9eddff; color:#e6f6ff;
-      background:#0a2b48; box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);
-    }
-
-    /* Before/After */
-    .hero-proof{ gap:12px; margin-top:12px; }
-    .proof-pair{ grid-template-columns:1fr; gap:12px; }
-    .badge-wrap img{ width:100%; height:160px; object-fit:cover; border-radius:12px; }
-    .img-badge{ top:10px; left:10px; padding:6px 10px; font-size:.82rem; box-shadow:0 2px 10px rgba(0,0,0,.18); }
-
-    /* Trust strip */
-    .trust-strip{
-      grid-auto-flow:row; gap:8px; justify-items:start; text-align:left;
-      padding:14px; border-radius:16px;
-      background: radial-gradient(60% 130% at 10% -10%, rgba(255,255,255,.06), transparent 55%),
-                  linear-gradient(180deg, #0e2238, #0b1e31);
-      box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.04);
-    }
-
-    /* Services */
-    .cards{ grid-template-columns:1fr 1fr; gap:12px; }
-    .card{ min-height:76px; padding:16px; border-radius:14px; }
-
-    /* Gallery */
-    .gallery{ grid-template-columns:1fr 1fr; gap:10px; }
-    .thumb img{ height:160px; }
-  }
-
-  /* ≤ 540px fine-tuning */
-  @media (max-width:540px){
-    .nav-cta .btn{ display:none; } /* avoid duplicate Call Now in header */
-    .hero{ padding-bottom:6px; }
-    .cards .card h3{ font-size:18px; line-height:1.25; text-align:left; }
-    .faq summary{ padding:10px 2px; font-size:18px; }
-  }
-
-  /* ≤ 360px ensure sticky bar never overlaps form submit */
-  @media (max-width:360px){
-    body{ padding-bottom:74px; }
-  }
-
-  /* Extras */
-  .thumb{ border-radius:16px; box-shadow:0 6px 18px rgba(0,0,0,.25); }
-  </style>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HydroSmiths | Driveway &amp; Patio Cleaning in North Walsham</title>
+<meta name="description" content="Local pressure washing for driveways, patios and paths in North Walsham and nearby Norfolk villages. Ask Ashley for a free written quote.">
+<meta name="theme-color" content="#082644"><link rel="canonical" href="https://www.hydro-smiths.com/">
+<link rel="icon" href="drop.svg"><link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
 </head>
-
-<body>
-  <!-- Header -->
-  <header class="site-header">
-    <div class="wrap nav-row">
-      <a class="brand" href="#home">
-        <img src="./hydrosmiths%20logo.png" alt="HydroSmiths pressure washing logo — North Walsham" class="brand-logo" loading="lazy" width="88" height="88">
-        <span>HydroSmiths</span>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#work">Our Work</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="nav-cta">
-        <a class="phone-link" href="tel:+447519589731" onclick="return gtag_report_conversion('tel:+447519589731')">📞 07519 589731</a>
-        <a class="btn btn-primary" href="tel:+447519589731" onclick="return gtag_report_conversion('tel:+447519589731')">Call Now</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Hero -->
-  <section id="home" class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-badge">
-        <img src="./hydrosmiths%20logo.png" alt="HydroSmiths logo — driveway & patio cleaning in North Walsham" class="hero-logo" loading="lazy" width="128" height="128">
-      </div>
-
-      <div class="hero-copy">
-        <h1>Driveway &amp; Patio Cleaning in North Walsham</h1>
-        <p class="hero-sub">
-          Where Pressure Meets Precision — expert exterior cleaning with pro equipment.
-          <strong>Get 10% off your first clean</strong> when you book today.
-        </p>
-
-        <div class="actions">
-          <a class="btn btn-primary" href="tel:+447519589731" onclick="return gtag_report_conversion('tel:+447519589731')">📞 Call Now for a Free Quote</a>
-          <a class="btn btn-outline" href="#contact">💬 Get Free Quote Online</a>
-        </div>
-
-        <div class="hero-proof">
-          <div class="proof-pair" aria-label="Before and after cleaning example">
-            <div class="badge-wrap">
-              <img loading="lazy" width="640" height="480" src="./before1.jpg" alt="Patio before pressure washing — HydroSmiths North Walsham">
-              <span class="img-badge before">Before</span>
-            </div>
-            <div class="badge-wrap">
-              <img loading="lazy" width="640" height="480" src="./after1.jpg" alt="Patio after pressure washing — HydroSmiths North Walsham">
-              <span class="img-badge after">After</span>
-            </div>
-          </div>
-
-          <small>⭐⭐⭐⭐⭐ “Amazing job — driveway looks brand new again!” — Sarah J.</small>
-
-          <div class="trust-strip" role="list">
-            <span role="listitem">🎯 10% off first clean</span>
-            <span role="listitem">📍 Local North Walsham business</span>
-            <span role="listitem">🛡️ Fully insured</span>
-            <span role="listitem">⚡ Fast quotes & friendly service</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services -->
-  <section id="services" class="section">
-    <div class="wrap">
-      <h2 class="section-title">Our Services</h2>
-      <div class="cards">
-        <a class="card" href="#work"><h3>Patios</h3></a>
-        <a class="card" href="#work"><h3>Driveways</h3></a>
-        <a class="card" href="#work"><h3>Walls</h3></a>
-        <a class="card" href="#work"><h3>Roof &amp; Gutter Cleaning</h3></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Work -->
-  <section id="work" class="section alt">
-    <div class="wrap">
-      <h2 class="section-title">Our Work — Before &amp; After</h2>
-
-      <h3 class="gallery-title">Patio Cleaning</h3>
-      <p class="gallery-sub">Recent patio cleans from local customers.</p>
-
-      <div class="gallery" id="patio-gallery"></div>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section id="about" class="section">
-    <div class="wrap">
-      <h2 class="section-title">About HydroSmiths</h2>
-      <p>We’re a local, reliable pressure washing team serving North Walsham and surrounding areas, restoring patios (driveways, walls &amp; roofs expanding soon) with safe, effective methods and pro equipment. Expect friendly service, fair pricing, and results that make your property shine.</p>
-    </div>
-  </section>
-
-  <!-- FAQs -->
-  <section id="faq" class="section">
-    <div class="wrap">
-      <h2 class="section-title">FAQs</h2>
-      <details class="faq"><summary>What do you clean?</summary><p>We specialise in <strong>patio cleaning</strong> and we’re expanding to <strong>driveways</strong>, <strong>walls</strong>, and <strong>roofs &amp; guttering</strong>.</p></details>
-      <details class="faq"><summary>How do I get a quote?</summary><p>Use the contact form below, message us on Facebook, or call <a href="tel:+447519589731">07519 589731</a> for a fast, free quote.</p></details>
-      <details class="faq"><summary>Do you use chemicals?</summary><p>We start with pressure-only cleaning. If a treatment is helpful, we’ll explain it first and use safe, appropriate products.</p></details>
-      <details class="faq"><summary>Are you insured?</summary><p>Yes—ask us for details any time.</p></details>
-      <details class="faq"><summary>Which areas do you cover?</summary><p>We cover our local area; if you’re nearby, get in touch and we’ll confirm availability.</p></details>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="section contact">
-    <div class="wrap contact-grid">
-      <div class="contact-left">
-        <h2 class="section-title">Get Your Free Quote</h2>
-        <p><strong>Phone:</strong> <a href="tel:+447519589731">07519 589731</a></p>
-        <p><strong>Email:</strong> <a href="mailto:hydrosmiths123@gmail.com">hydrosmiths123@gmail.com</a></p>
-        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/profile.php?id=61579866693542" target="_blank" rel="noopener">facebook.com/HydroSmiths</a></p>
-        <p class="small">💡 Calling is fastest for same-week availability.</p>
-      </div>
-
-      <form class="contact-form" action="https://formsubmit.co/hydrosmiths123@gmail.com" method="POST">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_subject" value="New message from HydroSmiths website">
-        <input type="hidden" name="_template" value="table">
-        <label><span>Name</span><input required name="name" type="text" placeholder="Your name"></label>
-        <label><span>Email</span><input required name="email" type="email" placeholder="you@example.com"></label>
-        <label><span>Phone</span><input required name="phone" type="tel" placeholder="07…"></label>
-        <label><span>Postcode</span><input required name="postcode" type="text" placeholder="e.g. NR28 0XX"></label>
-        <label><span>Service</span>
-          <select name="service" required>
-            <option value="">Select a service…</option>
-            <option>Patio Cleaning</option>
-            <option>Driveway Cleaning</option>
-            <option>Wall Cleaning</option>
-            <option>Roof &amp; Gutter Cleaning</option>
-          </select>
-        </label>
-        <label class="full"><span>Message</span>
-          <textarea required name="message" rows="4" placeholder="Tell us about the area, size, and any issues (moss, stains, etc.)"></textarea>
-        </label>
-        <button class="btn btn-primary full" type="submit" id="cta-form-submit">Get My Free Quote</button>
-        <p class="small">No spam. No obligation. We’ll get back quickly with availability. <strong>10% off your first clean</strong> when you book online today.</p>
-      </form>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="wrap">© 2025 HydroSmiths — Proudly Serving Our Local Community</div>
-  </footer>
-
-  <!-- Sticky mobile quick actions -->
-  <div class="sticky-cta" aria-label="Quick actions">
-    <a class="call" href="tel:+447519589731" onclick="return gtag_report_conversion('tel:+447519589731')">📞 Call Now</a>
-    <a class="quote" href="#contact">💬 Get Quote</a>
-  </div>
-
-  <!-- Lightbox -->
-  <div id="lightbox" class="lightbox" aria-hidden="true">
-    <button class="lightbox-close" aria-label="Close (Esc)">×</button>
-    <img class="lightbox-img" alt="Expanded before-and-after cleaning photo — HydroSmiths North Walsham">
-    <div class="lightbox-caption"></div>
-  </div>
-
-  <!-- Scripts -->
-  <script>
-  /* Smooth scroll with header offset */
-  (function(){
-    const header = document.querySelector('.site-header');
-    const getH = () => (header ? header.getBoundingClientRect().height : 0);
-    document.querySelectorAll('a[href^="#"]').forEach(a=>{
-      a.addEventListener('click', e=>{
-        const href = a.getAttribute('href');
-        if(!href || href === '#') return;
-        const id = href.slice(1);
-        const target = document.getElementById(id);
-        if(!target) return;
-        e.preventDefault();
-        const y = target.getBoundingClientRect().top + window.pageYOffset - (getH() + 10);
-        window.scrollTo({ top: y, behavior: 'smooth' });
-        target.setAttribute('tabindex','-1'); target.focus({preventScroll:true});
-      });
-    });
-  })();
-
-  /* Gallery data */
-  const galleries = {
-    patio: [
-      { src: "./before1.jpg",  caption: "Patio before pressure washing — HydroSmiths North Walsham", badge:'before' },
-      { src: "./after1.jpg",   caption: "Patio after pressure washing — HydroSmiths North Walsham",  badge:'after'  },
-      { src: "./beforeandafter.jpg", caption: "Patio clean finish — driveway & patio cleaning in North Walsham by HydroSmiths", badge:'' }
-    ]
-  };
-
-  /* Render gallery */
-  function renderGallery(id, items){
-    const el = document.getElementById(id);
-    if(!el) return;
-    el.innerHTML = "";
-    items.forEach((it)=>{
-      const card = document.createElement('button');
-      card.className = 'thumb'; card.type='button';
-      card.setAttribute('aria-label', it.caption || 'HydroSmiths cleaning photo');
-      const badge = it.badge==='before' ? '<span class="badge">Before</span>' :
-                    it.badge==='after'  ? '<span class="badge">After</span>'  : '';
-      card.innerHTML = `<img loading="lazy" width="800" height="600" src="${it.src}" alt="${it.caption || 'HydroSmiths pressure washing in North Walsham'}">${badge}`;
-      card.addEventListener('click', ()=>openLightbox(it.src, it.caption));
-      el.appendChild(card);
-    });
-  }
-  renderGallery('patio-gallery', galleries.patio);
-
-  /* Lightbox */
-  const lb = document.getElementById('lightbox');
-  const lbImg = lb.querySelector('.lightbox-img');
-  const lbCap = lb.querySelector('.lightbox-caption');
-  const lbClose = lb.querySelector('.lightbox-close');
-  let lastFocused=null;
-
-  function openLightbox(src,cap){
-    lastFocused=document.activeElement;
-    lbImg.src=src; lbCap.textContent=cap||'';
-    lb.classList.add('open'); lb.setAttribute('aria-hidden','false'); lbClose.focus();
-  }
-  function closeLightbox(){
-    lb.classList.remove('open'); lb.setAttribute('aria-hidden','true');
-    lbImg.src=''; lbCap.textContent='';
-    if(lastFocused && lastFocused.focus) lastFocused.focus();
-  }
-  lbClose.addEventListener('click', closeLightbox);
-  lb.addEventListener('click', e=>{ if(e.target===lb) closeLightbox(); });
-  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeLightbox(); });
-
-  /* Tiny tracking hooks (safe if gtag absent) */
-  function track(n,p){ try{ if(window.gtag){ gtag('event',n,p||{}); } }catch(e){} }
-  document.addEventListener('click',(e)=>{
-    const el=e.target.closest('a,button'); if(!el) return;
-    if(el.tagName==='A'&&(el.getAttribute('href')||'').startsWith('tel:')) track('click_call',{event_category:'engagement'});
-    if(el.id==='cta-form-submit') track('submit_quote',{event_category:'lead'});
-  },true);
-
-  /* Adjust jump to #contact so sticky bar doesn't cover heading */
-  document.querySelectorAll('a[href="#contact"]').forEach(a=>{
-    a.addEventListener('click', (e)=>{
-      const el = document.getElementById('contact');
-      if(!el) return;
-      e.preventDefault();
-      const sticky = document.querySelector('.sticky-cta');
-      const offset = (sticky ? sticky.getBoundingClientRect().height : 0) + 14;
-      const y = el.getBoundingClientRect().top + window.pageYOffset - offset;
-      window.scrollTo({ top: y, behavior: 'smooth' });
-      el.setAttribute('tabindex','-1'); el.focus({preventScroll:true});
-    });
-  });
-  </script>
-
-  <noscript>JavaScript is disabled. Call us on 07519 589731 for a fast quote.</noscript>
-</body>
-</html>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M7 3H4Q2 3 3 8Q6 18 16 21Q21 22 21 20V16L16 14L14 16Q10 14 8 10L10 8Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10Q20 15 12 22Q4 15 4 10a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="drive" viewBox="0 0 48 48"><path d="M4 28V12L24 3L44 12V28M10 28V15H38V28M11 21H37M11 27H37M16 28L6 44H42L32 28M12 35H36M23 35V44"/></symbol>
+<symbol id="patio" viewBox="0 0 48 48"><path d="M3 19Q7 6 24 6Q41 6 45 19ZM24 3V36M13 19Q15 10 24 6Q34 10 35 19M5 26L8 36H17M8 36V42M16 36V42M43 26L40 36H31M40 36V42M32 36V42M16 29H32M20 41H28L24 36Z"/></symbol>
+<symbol id="path" viewBox="0 0 48 48"><path d="M4 44Q7 32 24 26T30 5H19Q30 14 15 20Q3 24 4 31M4 44H38Q33 36 25 35Q46 20 34 10M21 11H34M20 17L34 20M12 22L23 26M7 33L25 35M4 16L7 10M4 16L2 12M40 34L45 27M40 34L39 29"/></symbol>
+</defs></svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="drop.svg" alt="">HydroSmiths</a>
+<nav id="nav"><a href="#services">Services</a><a href="#area">Areas covered</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+<a class="call" href="tel:+447519589731"><svg><use href="#phone"/></svg>07519 589731</a>
+<button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 6H21M3 12H21M3 18H21"/></svg></button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="copy">
+<div class="eyeline"><svg><use href="#pin"/></svg>North Walsham, Norfolk</div>
+<h1>Driveway &amp;<br><span>patio cleaning.</span></h1>
+<p>Hi, I’m Ashley. I pressure wash driveways, patios and garden paths in North Walsham and the surrounding villages.</p>
+<div class="actions"><a href="#contact" class="btn">Get a free quote</a><a class="secondary" href="#services">Explore services</a></div>
+</div></div>
+<div class="spray" aria-hidden="true"></div>
+</section>
+<section id="services" class="wrap section">
+<div class="eyeline">Services</div><h2>What I clean</h2>
+<div class="services">
+<article><svg><use href="#drive"/></svg><h3>Driveways</h3><p>Block paving and concrete drives. If the joints need fresh sand, I’ll include a dry-day return visit in your quote.</p><a data-job="Driveway" href="#contact">Get a driveway quote</a></article>
+<article><svg><use href="#patio"/></svg><h3>Patios</h3><p>Garden slabs and paved seating areas. I’ll check the stone and joints first, especially where pointing has come loose.</p><a href="#contact" data-job="Patio">Get a patio quote</a></article>
+<article><svg><use href="#path"/></svg><h3>Garden paths</h3><p>From the front step to the back gate. Ask about a path on its own or include it in a driveway or patio clean.</p><a href="#contact" data-job="Garden path">Get a path quote</a></article>
+</div>
+</section>
+<section id="area"><div class="wrap area"><svg><use href="#pin"/></svg><div><h3>Based in North Walsham</h3><p>I usually travel up to 20 miles, including Aylsham, Cromer, Mundesley and Stalham.</p></div><a href="#contact">Ask about coverage</a></div></section>
+<section class="wrap section split" id="faq">
+<div><div class="eyeline">FAQs</div><h2>Before I visit</h2></div>
+<div><details><summary>How much will it cost?</summary><p>The size, surface, condition and access all affect the price. Send your postcode and a rough size for a free written quote. If you’re unsure of the size, I can help measure it.</p></details>
+<details><summary>Do you need an outside tap?</summary><p>I usually use an outside tap at the property. If you don’t have one, let me know so we can check the options before booking.</p></details>
+<details><summary>Do I need to be home?</summary><p>We can agree access in advance. Please move vehicles, furniture and plant pots off the area before I arrive, or tell me if you need help.</p></details>
+<details><summary>Will every stain come out?</summary><p>Some oil, rust and deep marks can remain. I’ll flag anything that may need separate treatment before we agree the work.</p></details>
+<details><summary>What if the weather changes?</summary><p>If there’s a risk of ice or the conditions are unsuitable, I’ll contact you to rearrange. Block paving needs to dry before I can replace the jointing sand.</p></details></div>
+</section>
+<section id="contact"><div class="wrap section split">
+<div><div class="eyeline">Contact Ashley</div><h2>Get a free quote</h2>
+<p>Tell me what needs cleaning and where you’re based. I’ll get back to you with a free written quote.</p>
+<a class="contact" href="tel:+447519589731">07519 589731</a>
+<a class="contact" href="mailto:hydrosmiths123@gmail.com">hydrosmiths123@gmail.com</a>
+<a class="contact" href="sms:+447519589731">Text Ashley</a>
+</div>
+<form id="quote">
+<label>What needs cleaning?<select required id="job"><option value="">Select a service</option><option>Driveway</option><option>Patio</option><option>Garden path</option><option>Several areas</option><option>Other enquiry</option></select></label>
+<label>Postcode<input id="postcode" required autocomplete="postal-code" maxlength="9" placeholder="e.g. NR28 0AA" pattern=".*[a-zA-Z].*[0-9].*"></label>
+<label class="full">Job details (optional)<textarea rows="3" id="notes" maxlength="650" placeholder="Rough size, surface, access or any problem areas"></textarea></label>
+<label>Your name<input id="name" required maxlength="60" autocomplete="name"></label>
+<label>Phone (optional)<input type="tel" id="tel" autocomplete="tel" maxlength="24"></label>
+<button class="btn full">Review enquiry</button><small class="full">You can copy your enquiry or open it in your email app. Nothing is sent automatically.</small>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap bar"><a href="#top" class="brand"><img src="drop.svg" alt="">HydroSmiths</a><span>Where Pressure Meets Precision</span><a href="#top">Back to top</a></div></footer>
+<dialog aria-labelledby="review"><button class="close" aria-label="Close">×</button><h3 id="review">Your enquiry</h3><p>Send to hydrosmiths123@gmail.com</p><textarea id="draft" aria-label="Enquiry text" rows="9" readonly></textarea>
+<div class="actions"><a id="email" class="btn">Open email app</a><button id="copy">Copy text</button></div><small role="status">Use your email app to finish sending.</small></dialog>
+</body></html>
